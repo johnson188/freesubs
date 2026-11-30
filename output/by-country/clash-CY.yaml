@@ -4,31 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇿 NZ 01 - fldfh
+- name: 🇨🇾 CY 01 - fldfh
   type: vless
-  server: 202.37.33.80
+  server: 45.92.143.5
   port: 443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  uuid: 32161ae2-1a2d-4016-b765-0057247b366c
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: freeceshi6.frii.site
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
-    headers:
-      Host: freeceshi6.frii.site
+  reality-opts:
+    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
+  servername: b2f3fet.tr2.h1clayd.click
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇳🇿 NZ 01 - fldfh
+  - 🇨🇾 CY 01 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇿 NZ 01 - fldfh
+  - 🇨🇾 CY 01 - fldfh
 rules:
 - MATCH,PROXIES
