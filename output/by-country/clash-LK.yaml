@@ -19,7 +19,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 02 - fldfh
   type: vless
-  server: support.zoom.us
+  server: 170.114.46.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -32,7 +32,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 03 - fldfh
   type: vless
-  server: 170.114.46.6
+  server: support.zoom.us
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -45,7 +45,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 04 - fldfh
   type: vless
-  server: 170.114.45.6
+  server: 104.18.41.190
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -58,7 +58,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 05 - fldfh
   type: vless
-  server: 170.114.45.6
+  server: 172.64.146.66
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -71,7 +71,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 06 - fldfh
   type: vless
-  server: 170.114.46.6
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -84,7 +84,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 07 - fldfh
   type: vless
-  server: 170.114.45.6
+  server: 172.64.150.28
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -97,7 +97,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 08 - fldfh
   type: vless
-  server: support.zoom.us
+  server: 104.18.37.228
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -110,7 +110,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 09 - fldfh
   type: vless
-  server: 170.114.45.6
+  server: 170.114.46.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -123,7 +123,137 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 10 - fldfh
   type: vless
-  server: 104.18.30.133
+  server: 104.18.32.47
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 11 - fldfh
+  type: vless
+  server: 104.18.33.45
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 12 - fldfh
+  type: vless
+  server: 172.64.154.211
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 13 - fldfh
+  type: vless
+  server: 188.114.98.0
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 14 - fldfh
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 15 - fldfh
+  type: vless
+  server: 172.64.155.209
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 16 - fldfh
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 17 - fldfh
+  type: vless
+  server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 18 - fldfh
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 19 - fldfh
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 20 - fldfh
+  type: vless
+  server: 170.114.45.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -149,6 +279,16 @@ proxy-groups:
   - 🇱🇰 LK 08 - fldfh
   - 🇱🇰 LK 09 - fldfh
   - 🇱🇰 LK 10 - fldfh
+  - 🇱🇰 LK 11 - fldfh
+  - 🇱🇰 LK 12 - fldfh
+  - 🇱🇰 LK 13 - fldfh
+  - 🇱🇰 LK 14 - fldfh
+  - 🇱🇰 LK 15 - fldfh
+  - 🇱🇰 LK 16 - fldfh
+  - 🇱🇰 LK 17 - fldfh
+  - 🇱🇰 LK 18 - fldfh
+  - 🇱🇰 LK 19 - fldfh
+  - 🇱🇰 LK 20 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -164,5 +304,15 @@ proxy-groups:
   - 🇱🇰 LK 08 - fldfh
   - 🇱🇰 LK 09 - fldfh
   - 🇱🇰 LK 10 - fldfh
+  - 🇱🇰 LK 11 - fldfh
+  - 🇱🇰 LK 12 - fldfh
+  - 🇱🇰 LK 13 - fldfh
+  - 🇱🇰 LK 14 - fldfh
+  - 🇱🇰 LK 15 - fldfh
+  - 🇱🇰 LK 16 - fldfh
+  - 🇱🇰 LK 17 - fldfh
+  - 🇱🇰 LK 18 - fldfh
+  - 🇱🇰 LK 19 - fldfh
+  - 🇱🇰 LK 20 - fldfh
 rules:
 - MATCH,PROXIES
