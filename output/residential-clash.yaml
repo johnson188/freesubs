@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - fldfh
+- name: 🇹🇭 TH 01 (家宽) - fldfh
   type: vless
   server: 188.114.97.1
   port: 443
@@ -23,12 +23,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - fldfh
+  - 🇹🇭 TH 01 (家宽) - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - fldfh
+  - 🇹🇭 TH 01 (家宽) - fldfh
 rules:
 - MATCH,PROXIES
