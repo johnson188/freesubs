@@ -5,6 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - fldfh
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
+- name: 🇸🇪 SE 02 - fldfh
   type: vmess
   server: 62.93.166.184
   port: 1270
@@ -15,21 +27,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 02 - fldfh
-  type: vless
-  server: 6d0d3ct.se5.h1clayd.shop
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
 - name: 🇸🇪 SE 03 - fldfh
   type: vless
-  server: 153.56.228.241
+  server: 196.196.148.227
   port: 443
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   udp: true
@@ -81,18 +81,6 @@ proxies:
     path: /vless
     headers:
       Host: 5.178.109.174
-- name: 🇸🇪 SE 08 - fldfh
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,7 +93,6 @@ proxy-groups:
   - 🇸🇪 SE 05 - fldfh
   - 🇸🇪 SE 06 - fldfh
   - 🇸🇪 SE 07 - fldfh
-  - 🇸🇪 SE 08 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -118,6 +105,5 @@ proxy-groups:
   - 🇸🇪 SE 05 - fldfh
   - 🇸🇪 SE 06 - fldfh
   - 🇸🇪 SE 07 - fldfh
-  - 🇸🇪 SE 08 - fldfh
 rules:
 - MATCH,PROXIES
