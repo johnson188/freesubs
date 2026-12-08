@@ -19,32 +19,18 @@ proxies:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 02 - fldfh
   type: vless
-  server: 84.235.244.108
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: /vless
     headers:
-      Host: uae.unixzone.us
+      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 03 - fldfh
-  type: ss
-  server: 151.241.19.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 04 - fldfh
-  type: ss
-  server: 89.125.151.127
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 05 - fldfh
   type: vless
   server: 95.174.68.188
   port: 14430
@@ -57,27 +43,46 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 06 - fldfh
+- name: 🇦🇪 阿联酋 (UAE) 04 - fldfh
   type: vless
-  server: static.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: static.plumstatic.com
   network: ws
   ws-opts:
-    path: /ws
+    path: /
     headers:
-      Host: static.plumstatic.com
-- name: 🇦🇪 阿联酋 (UAE) 07 - fldfh
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 05 - fldfh
+  type: ss
+  server: 89.125.151.127
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 06 - fldfh
   type: ss
   server: 151.241.19.29
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇪 阿联酋 (UAE) 07 - fldfh
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 08 - fldfh
   type: ss
   server: 151.241.19.36
@@ -99,40 +104,12 @@ proxies:
     headers:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 10 - fldfh
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  type: ss
+  server: 151.241.19.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 11 - fldfh
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 12 - fldfh
-  type: vless
-  server: 217.60.147.54
-  port: 443
-  uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.60.147.54
 proxy-groups:
 - name: PROXIES
   type: select
@@ -148,8 +125,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 08 - fldfh
   - 🇦🇪 阿联酋 (UAE) 09 - fldfh
   - 🇦🇪 阿联酋 (UAE) 10 - fldfh
-  - 🇦🇪 阿联酋 (UAE) 11 - fldfh
-  - 🇦🇪 阿联酋 (UAE) 12 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -165,7 +140,5 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 08 - fldfh
   - 🇦🇪 阿联酋 (UAE) 09 - fldfh
   - 🇦🇪 阿联酋 (UAE) 10 - fldfh
-  - 🇦🇪 阿联酋 (UAE) 11 - fldfh
-  - 🇦🇪 阿联酋 (UAE) 12 - fldfh
 rules:
 - MATCH,PROXIES
