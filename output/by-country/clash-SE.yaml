@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - fldfh
   type: vmess
-  server: 138.199.55.230
+  server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -16,29 +16,27 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇪 SE 02 - fldfh
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 03 - fldfh
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 04 - fldfh
   type: vmess
   server: 62.93.166.184
@@ -49,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 05 - fldfh
   type: vmess
   server: 62.93.166.184
@@ -73,16 +71,19 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇪 SE 07 - fldfh
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 77.221.137.39
+  port: 443
+  uuid: 377e99dd-f99a-480f-b55d-481d4bc9ee84
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: servicequote.lucheeebezlimitnoekino.stream
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: 77.221.137.39
 - name: 🇸🇪 SE 08 - fldfh
   type: vmess
   server: 62.93.166.184
@@ -93,7 +94,96 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 09 - fldfh
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 10 - fldfh
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
+- name: 🇸🇪 SE 11 - fldfh
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 12 - fldfh
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 13 - fldfh
+  type: vless
+  server: 153.56.228.241
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
+- name: 🇸🇪 SE 14 - fldfh
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 15 - fldfh
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 16 - fldfh
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -107,6 +197,14 @@ proxy-groups:
   - 🇸🇪 SE 06 - fldfh
   - 🇸🇪 SE 07 - fldfh
   - 🇸🇪 SE 08 - fldfh
+  - 🇸🇪 SE 09 - fldfh
+  - 🇸🇪 SE 10 - fldfh
+  - 🇸🇪 SE 11 - fldfh
+  - 🇸🇪 SE 12 - fldfh
+  - 🇸🇪 SE 13 - fldfh
+  - 🇸🇪 SE 14 - fldfh
+  - 🇸🇪 SE 15 - fldfh
+  - 🇸🇪 SE 16 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -120,5 +218,13 @@ proxy-groups:
   - 🇸🇪 SE 06 - fldfh
   - 🇸🇪 SE 07 - fldfh
   - 🇸🇪 SE 08 - fldfh
+  - 🇸🇪 SE 09 - fldfh
+  - 🇸🇪 SE 10 - fldfh
+  - 🇸🇪 SE 11 - fldfh
+  - 🇸🇪 SE 12 - fldfh
+  - 🇸🇪 SE 13 - fldfh
+  - 🇸🇪 SE 14 - fldfh
+  - 🇸🇪 SE 15 - fldfh
+  - 🇸🇪 SE 16 - fldfh
 rules:
 - MATCH,PROXIES
