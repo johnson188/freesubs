@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇿 KZ 01 - fldfh"
+        "🇱🇺 LU 01 - fldfh",
+        "🇱🇺 LU 02 - fldfh",
+        "🇱🇺 LU 03 - fldfh",
+        "🇱🇺 LU 04 - fldfh"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇿 KZ 01 - fldfh"
+        "🇱🇺 LU 01 - fldfh",
+        "🇱🇺 LU 02 - fldfh",
+        "🇱🇺 LU 03 - fldfh",
+        "🇱🇺 LU 04 - fldfh"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01 - fldfh"
+        "🇳🇿 NZ 01 - fldfh",
+        "🇳🇿 NZ 02 - fldfh",
+        "🇳🇿 NZ 03 - fldfh"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01 - fldfh"
+        "🇳🇿 NZ 01 - fldfh",
+        "🇳🇿 NZ 02 - fldfh",
+        "🇳🇿 NZ 03 - fldfh"
       ],
       "url": "https://www.google.com/generate_204"
     },
