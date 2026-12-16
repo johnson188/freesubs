@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇲🇩 MD 01 - fldfh",
+        "🇲🇩 MD 02 - fldfh",
+        "🇲🇩 MD 03 - fldfh",
+        "🇲🇩 MD 04 - fldfh"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇲🇩 MD 01 - fldfh",
+        "🇲🇩 MD 02 - fldfh",
+        "🇲🇩 MD 03 - fldfh",
+        "🇲🇩 MD 04 - fldfh"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

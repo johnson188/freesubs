@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇹🇯 TJ 01 - fldfh",
+        "🇹🇯 TJ 02 - fldfh",
+        "🇹🇯 TJ 03 - fldfh",
+        "🇹🇯 TJ 04 - fldfh",
+        "🇹🇯 TJ 05 - fldfh"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇹🇯 TJ 01 - fldfh",
+        "🇹🇯 TJ 02 - fldfh",
+        "🇹🇯 TJ 03 - fldfh",
+        "🇹🇯 TJ 04 - fldfh",
+        "🇹🇯 TJ 05 - fldfh"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
