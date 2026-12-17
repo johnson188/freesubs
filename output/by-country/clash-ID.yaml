@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 04 - fldfh
   type: vmess
   server: 87.229.48.6
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 05 - fldfh
   type: vmess
   server: 87.229.48.6

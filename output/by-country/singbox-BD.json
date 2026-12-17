@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇩 BD 01 - fldfh",
+        "🇧🇩 BD 02 - fldfh",
+        "🇧🇩 BD 03 - fldfh",
+        "🇧🇩 BD 04 - fldfh",
+        "🇧🇩 BD 05 - fldfh",
+        "🇧🇩 BD 06 - fldfh",
+        "🇧🇩 BD 07 - fldfh",
+        "🇧🇩 BD 08 - fldfh",
+        "🇧🇩 BD 09 - fldfh"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇩 BD 01 - fldfh",
+        "🇧🇩 BD 02 - fldfh",
+        "🇧🇩 BD 03 - fldfh",
+        "🇧🇩 BD 04 - fldfh",
+        "🇧🇩 BD 05 - fldfh",
+        "🇧🇩 BD 06 - fldfh",
+        "🇧🇩 BD 07 - fldfh",
+        "🇧🇩 BD 08 - fldfh",
+        "🇧🇩 BD 09 - fldfh"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
