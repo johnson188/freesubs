@@ -12,6 +12,42 @@ proxies:
   password: Xsy8Ox4yOV3xLlpxtjzs3X
   udp: true
 - name: 🇿🇦 ZA 02 - fldfh
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: 🇿🇦 ZA 03 - fldfh
+  type: vmess
+  server: 217.217.207.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.217.207.17
+- name: 🇿🇦 ZA 04 - fldfh
+  type: vmess
+  server: 217.217.207.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.217.207.17
+- name: 🇿🇦 ZA 05 - fldfh
+  type: ss
+  server: 102.133.229.172
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: YY8xh7yRmHQmwqWf
+  udp: true
+- name: 🇿🇦 ZA 06 - fldfh
   type: vmess
   server: 217.217.207.8
   port: 1270
@@ -22,13 +58,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇿🇦 ZA 03 - fldfh
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +66,9 @@ proxy-groups:
   - 🇿🇦 ZA 01 - fldfh
   - 🇿🇦 ZA 02 - fldfh
   - 🇿🇦 ZA 03 - fldfh
+  - 🇿🇦 ZA 04 - fldfh
+  - 🇿🇦 ZA 05 - fldfh
+  - 🇿🇦 ZA 06 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -45,5 +77,8 @@ proxy-groups:
   - 🇿🇦 ZA 01 - fldfh
   - 🇿🇦 ZA 02 - fldfh
   - 🇿🇦 ZA 03 - fldfh
+  - 🇿🇦 ZA 04 - fldfh
+  - 🇿🇦 ZA 05 - fldfh
+  - 🇿🇦 ZA 06 - fldfh
 rules:
 - MATCH,PROXIES
