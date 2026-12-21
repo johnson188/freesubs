@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇺 LU 01 - fldfh
-  type: ss
-  server: 158.173.198.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 158.173.198.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇱🇺 LU 02 - fldfh
   type: vmess
   server: 158.173.198.17
@@ -23,17 +27,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇺 LU 03 - fldfh
-  type: vmess
-  server: 158.173.198.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇱🇺 LU 04 - fldfh
   type: vmess
   server: 158.173.198.8
   port: 1270
@@ -52,7 +45,6 @@ proxy-groups:
   - 🇱🇺 LU 01 - fldfh
   - 🇱🇺 LU 02 - fldfh
   - 🇱🇺 LU 03 - fldfh
-  - 🇱🇺 LU 04 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,6 +53,5 @@ proxy-groups:
   - 🇱🇺 LU 01 - fldfh
   - 🇱🇺 LU 02 - fldfh
   - 🇱🇺 LU 03 - fldfh
-  - 🇱🇺 LU 04 - fldfh
 rules:
 - MATCH,PROXIES
