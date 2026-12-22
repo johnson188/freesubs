@@ -6,28 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇯 TJ 01 - fldfh",
-        "🇹🇯 TJ 02 - fldfh",
-        "🇹🇯 TJ 03 - fldfh",
-        "🇹🇯 TJ 04 - fldfh",
-        "🇹🇯 TJ 05 - fldfh",
-        "🇹🇯 TJ 06 - fldfh",
-        "🇹🇯 TJ 07 - fldfh",
-        "🇹🇯 TJ 08 - fldfh"
+        "🇹🇯 TJ 01 - fldfh"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇯 TJ 01 - fldfh",
-        "🇹🇯 TJ 02 - fldfh",
-        "🇹🇯 TJ 03 - fldfh",
-        "🇹🇯 TJ 04 - fldfh",
-        "🇹🇯 TJ 05 - fldfh",
-        "🇹🇯 TJ 06 - fldfh",
-        "🇹🇯 TJ 07 - fldfh",
-        "🇹🇯 TJ 08 - fldfh"
+        "🇹🇯 TJ 01 - fldfh"
       ],
       "url": "https://www.google.com/generate_204"
     },
