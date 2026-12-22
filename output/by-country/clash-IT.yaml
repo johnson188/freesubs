@@ -6,42 +6,21 @@ log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01 - fldfh
   type: ss
-  server: 202.50.253.101
+  server: 202.50.253.119
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 02 - fldfh
   type: ss
-  server: 202.50.253.27
+  server: 202.50.253.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 03 - fldfh
-  type: ss
-  server: 57.131.27.21
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 04 - fldfh
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 05 - fldfh
-  type: ss
-  server: 202.50.253.36
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 06 - fldfh
   type: vmess
-  server: 185.164.175.151
+  server: 202.50.253.141
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -49,7 +28,36 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 202.50.253.141
+- name: 🇮🇹 意大利 (Italy) 04 - fldfh
+  type: ss
+  server: 81.22.36.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 05 - fldfh
+  type: vmess
+  server: 185.164.175.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.144
+- name: 🇮🇹 意大利 (Italy) 06 - fldfh
+  type: vmess
+  server: 185.164.175.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.42
 - name: 🇮🇹 意大利 (Italy) 07 - fldfh
   type: vmess
   server: 81.22.36.8
@@ -62,27 +70,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇹 意大利 (Italy) 08 - fldfh
-  type: vmess
-  server: 202.50.253.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 09 - fldfh
   type: ss
-  server: 202.50.253.27
+  server: 202.50.253.54
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 10 - fldfh
+- name: 🇮🇹 意大利 (Italy) 09 - fldfh
   type: vmess
-  server: 185.164.175.69
-  port: 11371
+  server: 81.22.36.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -90,28 +87,32 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇹 意大利 (Italy) 10 - fldfh
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇹 意大利 (Italy) 11 - fldfh
   type: ss
-  server: 202.50.253.45
+  server: 202.50.253.47
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 12 - fldfh
-  type: ss
-  server: 202.50.253.9
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 81.22.36.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇹 意大利 (Italy) 13 - fldfh
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 14 - fldfh
   type: vmess
   server: 185.164.175.133
   port: 11371
@@ -122,27 +123,34 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇹 意大利 (Italy) 14 - fldfh
+  type: ss
+  server: 202.50.253.137
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇹 意大利 (Italy) 15 - fldfh
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 16 - fldfh
   type: vmess
-  server: 202.50.253.6
-  port: 11371
+  server: 185.164.175.89
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 202.50.253.6
-- name: 🇮🇹 意大利 (Italy) 16 - fldfh
-  type: ss
-  server: 81.22.36.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: 185.164.175.89
 - name: 🇮🇹 意大利 (Italy) 17 - fldfh
   type: vmess
-  server: 185.164.175.78
+  server: 185.164.175.151
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -152,8 +160,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇹 意大利 (Italy) 18 - fldfh
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 19 - fldfh
   type: vmess
-  server: 202.50.253.42
+  server: 202.50.253.141
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -161,14 +176,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 19 - fldfh
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: 202.50.253.141
 - name: 🇮🇹 意大利 (Italy) 20 - fldfh
   type: vmess
   server: 202.50.253.6
@@ -181,40 +189,8 @@ proxies:
   skip-cert-verify: true
   servername: 202.50.253.6
 - name: 🇮🇹 意大利 (Italy) 21 - fldfh
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 22 - fldfh
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 23 - fldfh
-  type: ss
-  server: 202.50.253.54
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 24 - fldfh
   type: vmess
-  server: 185.164.175.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.62
-- name: 🇮🇹 意大利 (Italy) 25 - fldfh
-  type: vmess
-  server: 81.22.36.6
+  server: 202.50.253.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -222,8 +198,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 26 - fldfh
+  servername: 202.50.253.6
+- name: 🇮🇹 意大利 (Italy) 22 - fldfh
+  type: ss
+  server: 57.131.27.21
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 23 - fldfh
   type: vmess
   server: 202.50.253.42
   port: 11371
@@ -233,15 +216,33 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 202.50.253.42
-- name: 🇮🇹 意大利 (Italy) 27 - fldfh
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 24 - fldfh
+  type: vmess
+  server: 185.164.175.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.26
+- name: 🇮🇹 意大利 (Italy) 25 - fldfh
   type: ss
-  server: 202.50.253.47
+  server: 202.50.253.36
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 26 - fldfh
+  type: ss
+  server: 202.50.253.128
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 28 - fldfh
+- name: 🇮🇹 意大利 (Italy) 27 - fldfh
   type: vmess
   server: 202.50.253.141
   port: 11371
@@ -252,24 +253,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 202.50.253.141
-- name: 🇮🇹 意大利 (Italy) 29 - fldfh
+- name: 🇮🇹 意大利 (Italy) 28 - fldfh
   type: ss
-  server: 185.164.175.81
+  server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 30 - fldfh
+- name: 🇮🇹 意大利 (Italy) 29 - fldfh
   type: vmess
-  server: 81.22.36.8
-  port: 1270
+  server: 202.50.253.132
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
+- name: 🇮🇹 意大利 (Italy) 30 - fldfh
+  type: ss
+  server: 202.50.253.9
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇹 意大利 (Italy) 31 - fldfh
   type: vmess
   server: 185.164.175.153
@@ -283,7 +291,7 @@ proxies:
   servername: 185.164.175.153
 - name: 🇮🇹 意大利 (Italy) 32 - fldfh
   type: vmess
-  server: 202.50.253.132
+  server: 202.50.253.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -291,7 +299,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 202.50.253.42
 - name: 🇮🇹 意大利 (Italy) 33 - fldfh
   type: ss
   server: 202.50.253.45
@@ -300,36 +308,8 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 34 - fldfh
-  type: ss
-  server: 202.50.253.128
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 35 - fldfh
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 36 - fldfh
-  type: ss
-  server: 202.50.253.137
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 37 - fldfh
-  type: ss
-  server: 202.50.253.119
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 38 - fldfh
   type: vmess
-  server: 202.50.253.141
+  server: 185.164.175.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -337,7 +317,138 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 202.50.253.141
+  servername: 185.164.175.33
+- name: 🇮🇹 意大利 (Italy) 35 - fldfh
+  type: vmess
+  server: 81.22.36.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 36 - fldfh
+  type: vmess
+  server: 202.50.253.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 37 - fldfh
+  type: vmess
+  server: 185.164.175.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.51
+- name: 🇮🇹 意大利 (Italy) 38 - fldfh
+  type: vmess
+  server: 185.164.175.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 39 - fldfh
+  type: vmess
+  server: 185.164.175.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 40 - fldfh
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 41 - fldfh
+  type: vmess
+  server: 81.22.36.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 42 - fldfh
+  type: ss
+  server: 202.50.253.101
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 43 - fldfh
+  type: vmess
+  server: 185.164.175.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.144
+- name: 🇮🇹 意大利 (Italy) 44 - fldfh
+  type: vmess
+  server: 185.164.175.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.98
+- name: 🇮🇹 意大利 (Italy) 45 - fldfh
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 46 - fldfh
+  type: vmess
+  server: 185.164.175.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.62
+- name: 🇮🇹 意大利 (Italy) 47 - fldfh
+  type: vmess
+  server: 185.164.175.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -381,6 +492,15 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 36 - fldfh
   - 🇮🇹 意大利 (Italy) 37 - fldfh
   - 🇮🇹 意大利 (Italy) 38 - fldfh
+  - 🇮🇹 意大利 (Italy) 39 - fldfh
+  - 🇮🇹 意大利 (Italy) 40 - fldfh
+  - 🇮🇹 意大利 (Italy) 41 - fldfh
+  - 🇮🇹 意大利 (Italy) 42 - fldfh
+  - 🇮🇹 意大利 (Italy) 43 - fldfh
+  - 🇮🇹 意大利 (Italy) 44 - fldfh
+  - 🇮🇹 意大利 (Italy) 45 - fldfh
+  - 🇮🇹 意大利 (Italy) 46 - fldfh
+  - 🇮🇹 意大利 (Italy) 47 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -424,5 +544,14 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 36 - fldfh
   - 🇮🇹 意大利 (Italy) 37 - fldfh
   - 🇮🇹 意大利 (Italy) 38 - fldfh
+  - 🇮🇹 意大利 (Italy) 39 - fldfh
+  - 🇮🇹 意大利 (Italy) 40 - fldfh
+  - 🇮🇹 意大利 (Italy) 41 - fldfh
+  - 🇮🇹 意大利 (Italy) 42 - fldfh
+  - 🇮🇹 意大利 (Italy) 43 - fldfh
+  - 🇮🇹 意大利 (Italy) 44 - fldfh
+  - 🇮🇹 意大利 (Italy) 45 - fldfh
+  - 🇮🇹 意大利 (Italy) 46 - fldfh
+  - 🇮🇹 意大利 (Italy) 47 - fldfh
 rules:
 - MATCH,PROXIES
