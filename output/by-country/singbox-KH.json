@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇭 KH 01 - fldfh"
+        "🇰🇭 KH 01 - fldfh",
+        "🇰🇭 KH 02 - fldfh",
+        "🇰🇭 KH 03 - fldfh",
+        "🇰🇭 KH 04 - fldfh"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇭 KH 01 - fldfh"
+        "🇰🇭 KH 01 - fldfh",
+        "🇰🇭 KH 02 - fldfh",
+        "🇰🇭 KH 03 - fldfh",
+        "🇰🇭 KH 04 - fldfh"
       ],
       "url": "https://www.google.com/generate_204"
     },
