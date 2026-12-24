@@ -5,96 +5,47 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - fldfh
-  type: vmess
-  server: 104.21.80.180
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 02 - fldfh
-  type: vmess
-  server: 104.17.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 03 - fldfh
-  type: vmess
-  server: 104.17.147.222
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 04 - fldfh
   type: vless
-  server: 104.21.0.1
+  server: 104.16.231.132
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /AXiiovrXQp
     headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 05 - fldfh
-  type: vmess
-  server: 172.67.156.116
+      Host: lay-prairie-corporation-lines.trycloudflare.com
+- name: 🌐 其他地区 (Other) 02 - fldfh
+  type: vless
+  server: time.is
   port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /ws
+    path: /
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 06 - fldfh
-  type: vmess
-  server: 104.21.7.133
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 03 - fldfh
+  type: vless
+  server: cloudflare.182682.xyz
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /ws
+    path: /
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -103,9 +54,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - fldfh
   - 🌐 其他地区 (Other) 02 - fldfh
   - 🌐 其他地区 (Other) 03 - fldfh
-  - 🌐 其他地区 (Other) 04 - fldfh
-  - 🌐 其他地区 (Other) 05 - fldfh
-  - 🌐 其他地区 (Other) 06 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -114,8 +62,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - fldfh
   - 🌐 其他地区 (Other) 02 - fldfh
   - 🌐 其他地区 (Other) 03 - fldfh
-  - 🌐 其他地区 (Other) 04 - fldfh
-  - 🌐 其他地区 (Other) 05 - fldfh
-  - 🌐 其他地区 (Other) 06 - fldfh
 rules:
 - MATCH,PROXIES
