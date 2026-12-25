@@ -5,13 +5,126 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - fldfh
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.62
+- name: 🇧🇷 BR 02 - fldfh
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 03 - fldfh
   type: ss
-  server: 103.14.27.185
+  server: 151.244.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 02 - fldfh
+- name: 🇧🇷 BR 04 - fldfh
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 05 - fldfh
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇧🇷 BR 06 - fldfh
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 07 - fldfh
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 08 - fldfh
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 09 - fldfh
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇧🇷 BR 10 - fldfh
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 11 - fldfh
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 12 - fldfh
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 13 - fldfh
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -22,14 +135,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 03 - fldfh
+- name: 🇧🇷 BR 14 - fldfh
   type: ss
   server: 103.14.27.77
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 04 - fldfh
+- name: 🇧🇷 BR 15 - fldfh
   type: ss
   server: 103.14.27.239
   port: 19999
@@ -45,6 +158,17 @@ proxy-groups:
   - 🇧🇷 BR 02 - fldfh
   - 🇧🇷 BR 03 - fldfh
   - 🇧🇷 BR 04 - fldfh
+  - 🇧🇷 BR 05 - fldfh
+  - 🇧🇷 BR 06 - fldfh
+  - 🇧🇷 BR 07 - fldfh
+  - 🇧🇷 BR 08 - fldfh
+  - 🇧🇷 BR 09 - fldfh
+  - 🇧🇷 BR 10 - fldfh
+  - 🇧🇷 BR 11 - fldfh
+  - 🇧🇷 BR 12 - fldfh
+  - 🇧🇷 BR 13 - fldfh
+  - 🇧🇷 BR 14 - fldfh
+  - 🇧🇷 BR 15 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,5 +178,16 @@ proxy-groups:
   - 🇧🇷 BR 02 - fldfh
   - 🇧🇷 BR 03 - fldfh
   - 🇧🇷 BR 04 - fldfh
+  - 🇧🇷 BR 05 - fldfh
+  - 🇧🇷 BR 06 - fldfh
+  - 🇧🇷 BR 07 - fldfh
+  - 🇧🇷 BR 08 - fldfh
+  - 🇧🇷 BR 09 - fldfh
+  - 🇧🇷 BR 10 - fldfh
+  - 🇧🇷 BR 11 - fldfh
+  - 🇧🇷 BR 12 - fldfh
+  - 🇧🇷 BR 13 - fldfh
+  - 🇧🇷 BR 14 - fldfh
+  - 🇧🇷 BR 15 - fldfh
 rules:
 - MATCH,PROXIES
