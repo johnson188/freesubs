@@ -6,14 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - fldfh"
+        "🇯🇵 日本 (Japan) 01 (家宽) - fldfh"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - fldfh"
+        "🇯🇵 日本 (Japan) 01 (家宽) - fldfh"
       ],
       "url": "https://www.google.com/generate_204"
     },
