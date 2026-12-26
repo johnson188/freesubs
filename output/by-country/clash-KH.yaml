@@ -6,19 +6,12 @@ log-level: info
 proxies:
 - name: 🇰🇭 KH 01 - fldfh
   type: ss
-  server: 164.37.216.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇭 KH 02 - fldfh
-  type: ss
   server: 164.37.216.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇰🇭 KH 03 - fldfh
+- name: 🇰🇭 KH 02 - fldfh
   type: vmess
   server: 164.37.216.17
   port: 1270
@@ -29,7 +22,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇭 KH 04 - fldfh
+- name: 🇰🇭 KH 03 - fldfh
   type: vmess
   server: 164.37.216.15
   port: 11371
@@ -40,10 +33,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇰🇭 KH 04 - fldfh
+  type: ss
+  server: 164.37.216.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇰🇭 KH 05 - fldfh
   type: vmess
-  server: 164.37.216.17
-  port: 1270
+  server: 164.37.216.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -53,17 +53,6 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 06 - fldfh
   type: vmess
-  server: 164.37.216.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇭 KH 07 - fldfh
-  type: vmess
   server: 164.37.216.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -73,7 +62,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇭 KH 08 - fldfh
+- name: 🇰🇭 KH 07 - fldfh
   type: vmess
   server: 164.37.216.17
   port: 1270
@@ -96,7 +85,6 @@ proxy-groups:
   - 🇰🇭 KH 05 - fldfh
   - 🇰🇭 KH 06 - fldfh
   - 🇰🇭 KH 07 - fldfh
-  - 🇰🇭 KH 08 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -109,6 +97,5 @@ proxy-groups:
   - 🇰🇭 KH 05 - fldfh
   - 🇰🇭 KH 06 - fldfh
   - 🇰🇭 KH 07 - fldfh
-  - 🇰🇭 KH 08 - fldfh
 rules:
 - MATCH,PROXIES
