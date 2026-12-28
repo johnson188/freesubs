@@ -14,37 +14,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - fldfh
-  type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - fldfh
-  type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - fldfh
-  type: ss
-  server: 136.176.200.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - fldfh
   type: vmess
   server: 136.176.200.8
   port: 1270
@@ -55,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 06 - fldfh
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - fldfh
   type: vmess
   server: 136.176.200.6
   port: 11371
@@ -66,7 +37,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 07 - fldfh
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - fldfh
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - fldfh
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - fldfh
   type: vmess
   server: 136.176.200.8
   port: 1270
@@ -77,13 +70,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 08 - fldfh
-  type: ss
-  server: 136.176.200.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 中国台湾 (Taiwan) 07 - fldfh
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 08 - fldfh
+  type: vmess
+  server: 136.176.200.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 09 - fldfh
   type: vmess
   server: 136.176.200.15
@@ -97,8 +105,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 10 - fldfh
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -108,62 +116,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 11 - fldfh
   type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 12 - fldfh
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 13 - fldfh
-  type: vmess
   server: 136.176.200.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 14 - fldfh
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 15 - fldfh
-  type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 16 - fldfh
-  type: vmess
-  server: 136.176.200.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -188,11 +141,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 09 - fldfh
   - 🇹🇼 中国台湾 (Taiwan) 10 - fldfh
   - 🇹🇼 中国台湾 (Taiwan) 11 - fldfh
-  - 🇹🇼 中国台湾 (Taiwan) 12 - fldfh
-  - 🇹🇼 中国台湾 (Taiwan) 13 - fldfh
-  - 🇹🇼 中国台湾 (Taiwan) 14 - fldfh
-  - 🇹🇼 中国台湾 (Taiwan) 15 - fldfh
-  - 🇹🇼 中国台湾 (Taiwan) 16 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -209,10 +157,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 09 - fldfh
   - 🇹🇼 中国台湾 (Taiwan) 10 - fldfh
   - 🇹🇼 中国台湾 (Taiwan) 11 - fldfh
-  - 🇹🇼 中国台湾 (Taiwan) 12 - fldfh
-  - 🇹🇼 中国台湾 (Taiwan) 13 - fldfh
-  - 🇹🇼 中国台湾 (Taiwan) 14 - fldfh
-  - 🇹🇼 中国台湾 (Taiwan) 15 - fldfh
-  - 🇹🇼 中国台湾 (Taiwan) 16 - fldfh
 rules:
 - MATCH,PROXIES
