@@ -5,35 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - fldfh
-  type: vmess
-  server: 152.233.3.33
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇾 MY 02 - fldfh
-  type: vmess
-  server: 152.233.3.33
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇾 MY 03 - fldfh
   type: ss
   server: 152.233.3.33
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇾 MY 04 - fldfh
+- name: 🇲🇾 MY 02 - fldfh
   type: vmess
   server: 151.244.14.17
   port: 1270
@@ -44,7 +22,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇾 MY 05 - fldfh
+- name: 🇲🇾 MY 03 - fldfh
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 04 - fldfh
   type: vmess
   server: 151.244.14.8
   port: 1270
@@ -55,21 +44,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.14.8
+- name: 🇲🇾 MY 05 - fldfh
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇲🇾 MY 06 - fldfh
-  type: ss
-  server: 151.244.14.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 07 - fldfh
-  type: ss
-  server: 151.244.14.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 08 - fldfh
   type: vmess
   server: 151.244.14.8
   port: 1270
@@ -80,7 +62,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇾 MY 09 - fldfh
+- name: 🇲🇾 MY 07 - fldfh
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 08 - fldfh
   type: vmess
   server: 151.244.14.17
   port: 1270
@@ -91,20 +80,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇾 MY 10 - fldfh
-  type: vless
-  server: 104.21.32.1
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-1d56c2b45717
+- name: 🇲🇾 MY 09 - fldfh
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 9uzko2ejud3s.spz4h1ecuyhs.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/1d56c2b45717
-    headers:
-      Host: 9uzko2ejud3s.spz4h1ecuyhs.workers.dev
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -119,7 +105,6 @@ proxy-groups:
   - 🇲🇾 MY 07 - fldfh
   - 🇲🇾 MY 08 - fldfh
   - 🇲🇾 MY 09 - fldfh
-  - 🇲🇾 MY 10 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -134,6 +119,5 @@ proxy-groups:
   - 🇲🇾 MY 07 - fldfh
   - 🇲🇾 MY 08 - fldfh
   - 🇲🇾 MY 09 - fldfh
-  - 🇲🇾 MY 10 - fldfh
 rules:
 - MATCH,PROXIES
