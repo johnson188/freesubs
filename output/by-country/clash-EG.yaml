@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.83.235.17
 - name: 🇪🇬 EG 02 - fldfh
   type: vmess
   server: 87.83.235.8
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇪🇬 EG 04 - fldfh
   type: vmess
   server: 87.83.235.17
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.235.17
+  servername: None
 - name: 🇪🇬 EG 05 - fldfh
   type: ss
   server: 87.83.235.9
