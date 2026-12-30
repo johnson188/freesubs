@@ -6,22 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - fldfh",
-        "🇮🇷 IR 02 - fldfh",
-        "🇮🇷 IR 03 - fldfh",
-        "🇮🇷 IR 04 - fldfh",
-        "🇮🇷 IR 05 - fldfh"
+        "🇮🇷 IR 01 - fldfh"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - fldfh",
-        "🇮🇷 IR 02 - fldfh",
-        "🇮🇷 IR 03 - fldfh",
-        "🇮🇷 IR 04 - fldfh",
-        "🇮🇷 IR 05 - fldfh"
+        "🇮🇷 IR 01 - fldfh"
       ],
       "url": "https://www.google.com/generate_204"
     },
