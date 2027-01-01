@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇧🇩 BD 01 - fldfh
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -25,18 +25,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇧🇩 BD 03 - fldfh
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇧🇩 BD 04 - fldfh
   type: vmess
   server: 155.117.215.15
@@ -50,15 +50,15 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 05 - fldfh
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇧🇩 BD 06 - fldfh
   type: vmess
   server: 155.117.215.15
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 07 - fldfh
   type: vmess
   server: 155.117.215.15
@@ -80,7 +80,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇧🇩 BD 08 - fldfh
   type: ss
   server: 155.117.215.18
@@ -90,18 +90,7 @@ proxies:
   udp: true
 - name: 🇧🇩 BD 09 - fldfh
   type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 10 - fldfh
-  type: vmess
-  server: 155.117.215.17
+  server: 155.117.215.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -109,7 +98,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 155.117.215.17
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -124,7 +113,6 @@ proxy-groups:
   - 🇧🇩 BD 07 - fldfh
   - 🇧🇩 BD 08 - fldfh
   - 🇧🇩 BD 09 - fldfh
-  - 🇧🇩 BD 10 - fldfh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -139,6 +127,5 @@ proxy-groups:
   - 🇧🇩 BD 07 - fldfh
   - 🇧🇩 BD 08 - fldfh
   - 🇧🇩 BD 09 - fldfh
-  - 🇧🇩 BD 10 - fldfh
 rules:
 - MATCH,PROXIES
